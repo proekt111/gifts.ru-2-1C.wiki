@@ -26,3 +26,41 @@
 
 ## Внимание!
 Не публикуйте свои логины и пароли к сервису на открытых ресурсах наподобие форумов и бирж для фрилансеров. Помните, что это дает доступ в личный кабинет вашей компании и полной информацией о заказах.
+
+# Для разработчика
+
+Описание ПолногоАдресаРесурса  для HTTPзапрос-а :
+
+1) Авторизация,  получаем "sessionid" - ИДсессии (активна  ~ 10 минут) 
+
+https://logrus.gifts.ru/1c?method=auth&companycode=КОДКОМПАНИИ&login=ЛОГИН&passwd=ПАРОЛЬ
+
+{"result": {"sessionid": "350cef20-1fe3-4c67-8d96-8695635d1aea"}, 
+"status": "ok", "statusmessage": "success"}
+
+Т.е. полезные данные всегда должны приходить со status = "ok" и лежать в 
+поле "result"
+
+Любая ошибка будет отдаватьstatus = "error" и текст ошибки в поле 
+"statusmessage"
+
+2) Получение списка документов:
+
+https://logrus.gifts.ru/1c?method=list&sessionid=ИДсессии 
+
+
+{"data": [{"id": 4625686, "date": "2018-05-03", "type": "счет", "number": "2287942", "sumwithnds": 53530.00, "customerinn": "7720688104", "supplierinn": "7838307811"}, 
+{"id": 4626030, "date": "2018-05-03", "type": "счет", "number": "2288407", "sumwithnds": 186345.00, "customerinn": "7720688104", "supplierinn": "7838307811"}, 
+
+3) Получение документа по id = ИДДОКУМЕНТА:
+
+https://logrus.gifts.ru/1c?method=get&docid=ИДДОКУМЕНТА&sessionid=ИДсессии
+
+4) Отметка о заборе документа:
+
+https://logrus.gifts.ru/1c?method=check&docid=ИДДОКУМЕНТА&sessionid=ИДсессии
+
+
+4) Отметка об отказе в заборе документа:
+
+https://logrus.gifts.ru/1c?method=reject&docid=ИДДОКУМЕНТА&sessionid=ИДсессии
