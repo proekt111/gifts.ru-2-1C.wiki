@@ -49,8 +49,8 @@ https://logrus.gifts.ru/1c?method=auth&companycode=КОДКОМПАНИИ&login=
 https://logrus.gifts.ru/1c?method=list&sessionid=ИДсессии 
 
 
-{"data": [{"id": 4625686, "date": "2018-05-03", "type": "счет", "number": "2287942", "sumwithnds": 53530.00, "customerinn": "7720688104", "supplierinn": "7838307811"}, 
-{"id": 4626030, "date": "2018-05-03", "type": "счет", "number": "2288407", "sumwithnds": 186345.00, "customerinn": "7720688104", "supplierinn": "7838307811"}, 
+`{"data": [{"id": 4625686, "date": "2018-05-03", "type": "счет", "number": "2287942", "sumwithnds": 53530.00, "customerinn": "7720688104", "supplierinn": "7838307811"}, `
+`{"id": 4626030, "date": "2018-05-03", "type": "счет", "number": "2288407", "sumwithnds": 186345.00, "customerinn": "7720688104", "supplierinn": "7838307811"}`, 
 
 3) Получение документа по id = ИДДОКУМЕНТА:
 
