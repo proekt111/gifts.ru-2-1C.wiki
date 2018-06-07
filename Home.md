@@ -63,6 +63,7 @@ https://logrus.gifts.ru/1c?method=list&sessionid=ИДсессии
 
 Метод list принимает параметры: begindate, enddate для указания периода:
 https://logrus.gifts.ru/1c?method=list&sessionid=ИДсессии&begindate=2018-04-01&enddate=2018-04-20
+
 Если они не заданы, сервис отдаст все документа за неделю от текущей даты. 
 Максимальный период - 31 день.
 
