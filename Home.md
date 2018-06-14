@@ -65,6 +65,7 @@ https://logrus.gifts.ru/1c?method=list&sessionid=ИДсессии
 https://logrus.gifts.ru/1c?method=list&sessionid=ИДсессии&begindate=2018-04-01&enddate=2018-04-20
 Если begindate, enddateне заданы, сервис отдаст все документа за неделю от текущей даты. Максимальный период - 31 день.
 Параметр doctypeid для типа документа:
+doctypeid=0 - резерв
 doctypeid=1 - счет
 doctypeid=2 - УПД 
 Если не задан, отдаются все типы документов за период.
